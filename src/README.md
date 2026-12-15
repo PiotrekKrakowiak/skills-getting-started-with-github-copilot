@@ -27,6 +27,21 @@ A super simple FastAPI application that allows students to view and sign up for 
    - API documentation: http://localhost:8000/docs
    - Alternative documentation: http://localhost:8000/redoc
 
+## Running Backend Tests
+
+From the repository root, install the project dependencies and run the tests:
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+The separate `tests/` directory uses Python's built-in `unittest` runner and
+FastAPI's `TestClient`; no running server or pytest installation is required.
+Tests cover activity listing, signup, unregistration, and the root redirect.
+Tests that use activity data replace the in-memory data for each test and restore
+it afterward.
+
 ## API Endpoints
 
 | Method | Endpoint                                                          | Description                                                         |
