@@ -74,6 +74,92 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-section {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-top: 1px solid #dce1f0;
+  border-radius: 0 0 5px 5px;
+  background-color: #eef1fa;
+}
+
+.participants-section h5 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #1a237e;
+}
+
+.participants-count {
+  min-width: 24px;
+  padding: 1px 7px;
+  border-radius: 12px;
+  background-color: #1a237e;
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+
+.participants-list {
+  list-style: none;
+  font-size: 14px;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 3px 0;
+}
+
+.participants-list li span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.participants-list .participant-delete {
+  display: inline-flex;
+  flex-shrink: 0;
+  padding: 6px;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #9c2929;
+}
+
+.participants-list .participant-delete:hover {
+  background-color: #f9dddd;
+}
+
+.participants-list .participant-delete:focus-visible {
+  outline: 2px solid #9c2929;
+  outline-offset: 2px;
+}
+
+.participants-list .participant-delete:disabled {
+  cursor: wait;
+  opacity: 0.5;
+}
+
+.participant-delete svg {
+  width: 18px;
+  height: 18px;
+}
+
+.participants-section .participants-error {
+  margin: 8px 0 0;
+  color: #a32121;
+  font-size: 14px;
+}
+
+.participants-section .participants-empty {
+  margin-bottom: 0;
+  color: #555;
+  font-size: 14px;
+  font-style: italic;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
